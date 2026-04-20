@@ -1,0 +1,52 @@
+  <section class="section-card sponsor-blurred" id="sponsors">
+    <div class="section-label">Sponsors</div>
+    <h2 class="section-title">Featured sponsors</h2>
+    <div class="sponsor-tier-rows">
+      <article class="sponsor-tier-row">
+        <div class="sponsor-tier-head">
+          <span class="tier-badge tier-platinum">Platinum</span>
+          <span class="sponsor-role">1 Sponsor</span>
+        </div>
+        <div class="sponsor-pill-list">
+          <a class="sponsor-pill sponsor-pill-link" href="sponsor-ngn.html#tier-platinum-row" target="_blank" rel="noopener noreferrer" aria-label="Open Platinum sponsor details">
+            <div class="sponsor-name">Sponsor 1</div>
+            <p class="sponsor-service">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </a>
+        </div>
+      </article>
+
+      <article class="sponsor-tier-row">
+        <div class="sponsor-tier-head">
+          <span class="tier-badge tier-gold">Gold</span>
+          <span class="sponsor-role">3 Sponsors</span>
+        </div>
+        <div class="sponsor-pill-list">
+          <a class="sponsor-pill sponsor-pill-link" href="sponsor-ngn.html#tier-gold-row" target="_blank" rel="noopener noreferrer" aria-label="Open Gold sponsor details">
+            <div class="sponsor-name">Sponsor 2</div>
+            <p class="sponsor-service">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </a>
+          <a class="sponsor-pill sponsor-pill-link" href="sponsor-ngn.html#tier-gold-row" target="_blank" rel="noopener noreferrer" aria-label="Open Gold sponsor details">
+            <div class="sponsor-name">Sponsor 3</div>
+            <p class="sponsor-service">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </a>
+          <a class="sponsor-pill sponsor-pill-link" href="sponsor-ngn.html#tier-gold-row" target="_blank" rel="noopener noreferrer" aria-label="Open Gold sponsor details">
+            <div class="sponsor-name">Sponsor 4</div>
+            <p class="sponsor-service">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </a>
+        </div>
+      </article>
+
+      <article class="sponsor-tier-row">
+        <div class="sponsor-tier-head">
+          <span class="tier-badge tier-silver">Silver</span>
+          <span class="sponsor-role">1 Sponsor</span>
+        </div>
+        <div class="sponsor-pill-list">
+          <a class="sponsor-pill sponsor-pill-link" href="sponsor-ngn.html#tier-silver-row" target="_blank" rel="noopener noreferrer" aria-label="Open Silver sponsor details">
+            <div class="sponsor-name">Sponsor 5</div>
+            <p class="sponsor-service">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section> 
